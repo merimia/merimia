@@ -26,4 +26,10 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-merimia.github.io-F9D5E0?style=flat&labelColor=C97A8E)](https://merimia.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ayat--merimi-F9D5E0?style=flat&logo=linkedin&logoColor=white&labelColor=C97A8E)](https://linkedin.com/in/ayat-merimi)
 
+### 🐍 My contributions
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/merimia/merimia/output/snake-pink-dark.svg">
+  <img alt="Pink snake eating my contribution graph" src="https://raw.githubusercontent.com/merimia/merimia/output/snake-pink.svg">
+</picture>
+
 <img src="https://capsule-render.vercel.app/api?type=waving&height=90&section=footer&color=0:C97A8E,100:F9D5E0" width="100%">
