@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:F9D5E0,100:C97A8E&text=Ayat%20Merimi&fontColor=ffffff&fontSize=46&fontAlignY=38" alt="Ayat Merimi" width="100%">
+<img src="assets/banner.svg" alt="Ayat Merimi, soft heart, hard firewall" width="100%">
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=C97A8E&center=true&vCenter=true&width=480&lines=Future+engineer.+Present+learner.;Cybersecurity+enthusiast+%F0%9F%8E%80;CTF+player+%C2%B7+Builder+%C2%B7+Learner" alt="Future engineer. Present learner.">
 
