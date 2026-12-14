@@ -8,7 +8,7 @@
 
 ### 🎀 About me
 - 🎓 Computer science student, focused on **cybersecurity**
-- 💼 Systems & network technician at **Process Informatique** (firewalls, monitoring, support)
+- 💼 Working as a systems & network technician (firewalls, monitoring, support)
 - 🚩 I enjoy CTF challenges on Root-Me and TryHackMe
 - 🌱 Long-term goal: research in cybersecurity
 
