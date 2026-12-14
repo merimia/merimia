@@ -1,16 +1,29 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**merimia/merimia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:F9D5E0,100:C97A8E&text=Ayat%20Merimi&fontColor=ffffff&fontSize=46&fontAlignY=38" alt="Ayat Merimi" width="100%">
 
-Here are some ideas to get you started:
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=C97A8E&center=true&vCenter=true&width=480&lines=Future+engineer.+Present+learner.;Cybersecurity+enthusiast+%F0%9F%8E%80;CTF+player+%C2%B7+Builder+%C2%B7+Learner" alt="Future engineer. Present learner.">
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+### 🎀 About me
+- 🎓 Computer science student, focused on **cybersecurity**
+- 💼 Systems & network technician at **Process Informatique** (firewalls, monitoring, support)
+- 🚩 I enjoy CTF challenges on Root-Me and TryHackMe
+- 🌱 Long-term goal: research in cybersecurity
+
+### 🛠️ Tools I use
+![Python](https://img.shields.io/badge/Python-C97A8E?style=flat&logo=python&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-C97A8E?style=flat&logo=php&logoColor=white)
+![Java](https://img.shields.io/badge/Java-C97A8E?style=flat&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-C97A8E?style=flat&logo=javascript&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-C97A8E?style=flat&logo=mysql&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-C97A8E?style=flat&logo=linux&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-C97A8E?style=flat&logo=docker&logoColor=white)
+![pfSense](https://img.shields.io/badge/pfSense-C97A8E?style=flat&logo=pfsense&logoColor=white)
+
+### 🌸 Find me
+[![Portfolio](https://img.shields.io/badge/Portfolio-merimia.github.io-F9D5E0?style=flat&labelColor=C97A8E)](https://merimia.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ayat--merimi-F9D5E0?style=flat&logo=linkedin&logoColor=white&labelColor=C97A8E)](https://linkedin.com/in/ayat-merimi)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=90&section=footer&color=0:C97A8E,100:F9D5E0" width="100%">
