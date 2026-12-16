@@ -20,7 +20,7 @@
 ![SQL](https://img.shields.io/badge/SQL-C97A8E?style=flat&logo=mysql&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-C97A8E?style=flat&logo=linux&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-C97A8E?style=flat&logo=docker&logoColor=white)
-![pfSense](https://img.shields.io/badge/pfSense-C97A8E?style=flat&logo=pfsense&logoColor=white)
+![OPNsense](https://img.shields.io/badge/OPNsense-C97A8E?style=flat&logo=opnsense&logoColor=white)
 
 ### 🌸 Find me
 [![Portfolio](https://img.shields.io/badge/Portfolio-merimia.github.io-F9D5E0?style=flat&labelColor=C97A8E)](https://merimia.github.io)
