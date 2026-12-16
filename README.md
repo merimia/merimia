@@ -24,7 +24,7 @@
 
 ### 🌸 Find me
 [![Portfolio](https://img.shields.io/badge/Portfolio-merimia.github.io-F9D5E0?style=flat&labelColor=C97A8E)](https://merimia.github.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-ayat--merimi-F9D5E0?style=flat&logo=linkedin&logoColor=white&labelColor=C97A8E)](https://linkedin.com/in/ayat-merimi)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ayat--merimi-F9D5E0?style=flat&logo=linkedin&logoColor=white&labelColor=C97A8E)](https://www.linkedin.com/in/ayat-merimi-6b567b309/)
 
 ### 🐍 My contributions
 <picture>
